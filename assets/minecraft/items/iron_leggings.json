@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "range_dispatch",
+    "property": "custom_model_data",
+    "entries": [
+      {
+        "threshold": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reloaded:item/season10/christmas/snowman/leggings"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "reloaded:item/season10/christmas/reindeer/leggings"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "model",
+          "model": "reloaded:item/season10/christmas/nutcracker/leggings"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "property": "minecraft:custom_model_data",
+      "model": "minecraft:item/iron_leggings"
+    }
+  }
+}

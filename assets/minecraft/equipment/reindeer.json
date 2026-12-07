@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:reindeer"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:reindeer"
+      }
+    ]
+  }
+}

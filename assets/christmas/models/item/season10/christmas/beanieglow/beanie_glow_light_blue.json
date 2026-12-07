@@ -1,0 +1,141 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"10": "christmas:item/season10/christmas/beanieglow/light_blue"
+	},
+	"elements": [
+		{
+			"from": [3, 5, 3],
+			"to": [13, 9, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 7, 3]},
+			"faces": {
+				"north": {"uv": [8, 6.5, 10.5, 7.5], "texture": "#10"},
+				"east": {"uv": [8, 7.75, 10.5, 8.75], "texture": "#10"},
+				"south": {"uv": [0, 9, 2.5, 10], "texture": "#10"},
+				"west": {"uv": [8, 9, 10.5, 10], "texture": "#10"},
+				"up": {"uv": [5.5, 2.5, 3, 0], "texture": "#10"},
+				"down": {"uv": [5.5, 2.75, 3, 5.25], "texture": "#10"}
+			}
+		},
+		{
+			"from": [13.5, 9.5, 13.5],
+			"to": [2.5, 4.5, 2.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 7, 3]},
+			"faces": {
+				"north": {"uv": [8, 0, 10.75, 1.25], "texture": "#10"},
+				"east": {"uv": [8, 1.5, 10.75, 2.75], "texture": "#10"},
+				"south": {"uv": [8, 0, 10.75, 1.25], "texture": "#10"},
+				"west": {"uv": [8, 1.5, 10.75, 2.75], "texture": "#10"},
+				"up": {"uv": [2.75, 3, 0, 5.75], "texture": "#10"},
+				"down": {"uv": [2.75, 3, 0, 5.75], "texture": "#10"}
+			}
+		},
+		{
+			"from": [4, 6.89733, 4.72411],
+			"to": [12, 11.89733, 12.72411],
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [8, 9.76883, 9.64746]},
+			"faces": {
+				"north": {"uv": [2.75, 9.75, 4.75, 11], "texture": "#10"},
+				"east": {"uv": [5, 9.75, 7, 11], "texture": "#10"},
+				"south": {"uv": [0, 10.25, 2, 11.5], "texture": "#10"},
+				"west": {"uv": [7.25, 10.25, 9.25, 11.5], "texture": "#10"},
+				"up": {"uv": [7.75, 2, 5.75, 0], "texture": "#10"},
+				"down": {"uv": [7.75, 2.25, 5.75, 4.25], "texture": "#10"}
+			}
+		},
+		{
+			"from": [12.5, 12.39733, 13.22411],
+			"to": [3.5, 6.39733, 4.22411],
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [8, 9.76883, 9.64746]},
+			"faces": {
+				"north": {"uv": [8, 4.75, 10.25, 6.25], "texture": "#10"},
+				"east": {"uv": [5.5, 8, 7.75, 9.5], "texture": "#10"},
+				"south": {"uv": [8, 4.75, 10.25, 6.25], "texture": "#10"},
+				"west": {"uv": [5.5, 8, 7.75, 9.5], "texture": "#10"},
+				"up": {"uv": [7.75, 5.5, 5.5, 7.75], "texture": "#10"},
+				"down": {"uv": [7.75, 5.5, 5.5, 7.75], "texture": "#10"}
+			}
+		},
+		{
+			"from": [6, 9.92735, 6.16702],
+			"to": [10, 13.92735, 10.16702],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8, 9.76883, 9.64746]},
+			"faces": {
+				"north": {"uv": [10.75, 9, 11.75, 10], "texture": "#10"},
+				"east": {"uv": [11, 1.5, 12, 2.5], "texture": "#10"},
+				"south": {"uv": [11, 10.25, 12, 11.25], "texture": "#10"},
+				"west": {"uv": [2.25, 11.25, 3.25, 12.25], "texture": "#10"},
+				"up": {"uv": [4.5, 12.25, 3.5, 11.25], "texture": "#10"},
+				"down": {"uv": [5.75, 11.25, 4.75, 12.25], "texture": "#10"}
+			}
+		},
+		{
+			"from": [10.5, 14.42735, 10.66702],
+			"to": [5.5, 9.42735, 5.66702],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8, 9.76883, 9.64746]},
+			"faces": {
+				"north": {"uv": [10.5, 4.5, 11.75, 5.75], "texture": "#10"},
+				"east": {"uv": [10.75, 6, 12, 7.25], "texture": "#10"},
+				"south": {"uv": [10.5, 4.5, 11.75, 5.75], "texture": "#10"},
+				"west": {"uv": [10.75, 6, 12, 7.25], "texture": "#10"},
+				"up": {"uv": [12.25, 0, 11, 1.25], "texture": "#10"},
+				"down": {"uv": [12.25, 0, 11, 1.25], "texture": "#10"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, 137, 0],
+			"translation": [0, 0, -2],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 137, 0],
+			"translation": [0, 0, -2],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 137, 0],
+			"translation": [11.5, -4.5, -13]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 137, 0],
+			"translation": [11.5, -4.5, -13]
+		},
+		"ground": {
+			"translation": [0, 1, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [22.5, 155, 0],
+			"translation": [0, -1, 0],
+			"scale": [0.9, 0.9, 0.9]
+		},
+		"head": {
+			"translation": [0, 6.5, 0],
+			"scale": [1.6, 1.6, 1.6]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 0, -6],
+			"scale": [2, 2, 2]
+		},
+		"on_shelf": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 0, 4]
+		}
+	},
+	"groups": [
+		{
+			"name": "winter_beanie",
+			"origin": [3, 7, 3],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4, 5]
+		}
+	],
+	"mcmodels": "0102c14144045341ad813c9fa901e1b5"
+}
