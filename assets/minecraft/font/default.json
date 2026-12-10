@@ -1,6 +1,6 @@
 	{
 		"providers":[
-            {"ascent":59,"chars":["㍿"],"file":"reloaded:logo/rl.png","height":120,"type":"bitmap"},
+            {"ascent":59,"chars":["㍿"],"file":"reloaded:logo/rsmp10w.png","height":120,"type":"bitmap"},
             {"file":"reloaded:rank/owner.png","chars":[""],"height":7,"ascent":7,"type":"bitmap"},
             {"file":"reloaded:rank/admin.png","chars":[""],"height":7,"ascent":7,"type":"bitmap"},
             {"file":"reloaded:rank/mod.png","chars":[""],"height":7,"ascent":7,"type":"bitmap"},

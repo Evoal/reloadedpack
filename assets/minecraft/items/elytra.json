@@ -16,6 +16,37 @@
     },
     "entries": [
       {
+        "threshold": 11,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:broken",
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "reloaded:item/season10/elytra/golem_broken",
+            "tints": []
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "reloaded:item/season10/elytra/golem"
+          }
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "minecraft:condition",
+          "property": "minecraft:broken",
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "reloaded:item/season10/elytra/christmas_broken"
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "reloaded:item/season10/elytra/christmas"
+          }
+        }
+      },
+      {
         "threshold": 9,
         "model": {
           "type": "minecraft:condition",
